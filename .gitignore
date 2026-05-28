@@ -1,13 +1,58 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# Dependencies
 node_modules/
+
+# Expo
 .expo/
+.expo-shared/
 dist/
-npm-debug.*
+web-build/
+expo-env.d.ts
+
+# Native credentials & signing
+*.orig.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
-*.orig.*
-web-build/
+*.pem
+*.keystore
+!debug.keystore
+
+# Metro
+.metro-health-check*
+
+# Logs / debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment variables
 .env
-.env.local
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.iml
+
+# iOS (generado con `npx expo prebuild`)
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+DerivedData/
